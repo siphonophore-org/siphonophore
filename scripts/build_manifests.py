@@ -1,7 +1,7 @@
 """Builds the stable and unstable Jellyfin plugin manifests from each plugin's GitHub releases.
 
-A release marked as a pre-release goes in the unstable manifest only. Every other release goes in both,
-so a server on the unstable repository still gets each stable version.
+A release marked as a pre-release goes in the unstable manifest only, and every other release goes in the
+stable manifest only, so neither channel lists the other's builds.
 
 Each release's zip is downloaded once and its checksum and meta.json are kept in data/assets.json. A
 zip is fetched again only when GitHub reports it changed.
@@ -152,11 +152,11 @@ def build(plugins, fetch, cache):
     for plugin in plugins:
         pairs = entries_for(plugin, fetch(plugin["repo"]), cache)
         stable_versions = [entry for entry, prerelease in pairs if not prerelease]
-        all_versions = [entry for entry, _ in pairs]
+        unstable_versions = [entry for entry, prerelease in pairs if prerelease]
         if stable_versions:
             stable.append(manifest_entry(plugin, stable_versions))
-        if all_versions:
-            unstable.append(manifest_entry(plugin, all_versions))
+        if unstable_versions:
+            unstable.append(manifest_entry(plugin, unstable_versions))
     return stable, unstable
 
 

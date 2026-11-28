@@ -52,12 +52,19 @@ class BuildTests(unittest.TestCase):
         with mock.patch.object(bm, "request", side_effect=fake_request):
             return bm.build([PLUGIN], lambda repo: releases, {} if cache is None else cache)
 
-    def test_prereleases_go_only_in_unstable(self):
+    def test_each_channel_lists_only_its_own_builds(self):
         zips = {"example-1.0.0.0.zip": plugin_zip("1.0.0.0"), "example-1.1.0.0.zip": plugin_zip("1.1.0.0")}
         stable, unstable = self.run_build([release("v1.0.0.0"), release("v1.1.0.0", prerelease=True)], zips)
 
         self.assertEqual([v["version"] for v in stable[0]["versions"]], ["1.0.0.0"])
-        self.assertEqual([v["version"] for v in unstable[0]["versions"]], ["1.1.0.0", "1.0.0.0"])
+        self.assertEqual([v["version"] for v in unstable[0]["versions"]], ["1.1.0.0"])
+
+    def test_a_plugin_with_only_stable_releases_is_not_in_unstable(self):
+        zips = {"example-1.0.0.0.zip": plugin_zip("1.0.0.0")}
+        stable, unstable = self.run_build([release("v1.0.0.0")], zips)
+
+        self.assertEqual(stable[0]["owner"], "siphonophore")
+        self.assertEqual(unstable, [])
 
     def test_versions_sort_by_number_not_text(self):
         zips = {"example-1.0.9.0.zip": plugin_zip("1.0.9.0"), "example-1.0.10.0.zip": plugin_zip("1.0.10.0")}

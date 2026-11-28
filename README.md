@@ -20,13 +20,13 @@ https://repo.siphonophore.org/stable
 
 ### Unstable
 
-Every stable release plus test builds that are still being tried out. Test builds can break things, so keep a backup of your Jellyfin data.
+Test builds that are still being tried out, and only those. Test builds can break things, so keep a backup of your Jellyfin data.
 
 ```
 https://repo.siphonophore.org/unstable
 ```
 
-Add only one of the two. Jellyfin offers the newest version it finds across all repositories, so adding both is the same as adding Unstable.
+Add only one of the two. Each lists only its own builds, and an unstable build always sorts after every stable release, so with both added Jellyfin offers the unstable builds.
 
 ## Plugins
 
@@ -42,7 +42,7 @@ Each plugin publishes its own GitHub releases. This repository turns them into t
 | Channel | URL | Lists | Version |
 | :--- | :--- | :--- | :--- |
 | Stable | `https://repo.siphonophore.org/stable` | Every published release that is not a pre-release | `JJ.JJ.F.B`, such as `12.4.0.0` |
-| Unstable | `https://repo.siphonophore.org/unstable` | Every stable release, plus every pre-release | `JJ.JJ.YYYY.N`, such as `12.4.2026.1` |
+| Unstable | `https://repo.siphonophore.org/unstable` | Every pre-release, and no stable release | `JJ.JJ.YYYY.N`, such as `12.4.2026.1` |
 
 `JJ.JJ` is the Jellyfin version the release targets. An unstable version holds the year and a count that goes up by one with each unstable build, so it sorts after every stable release and after the builds before it.
 
@@ -52,7 +52,7 @@ Each plugin publishes its own GitHub releases. This repository turns them into t
 2. Run **Sync Branches** with `promote` from the plugin's Actions tab. It moves `main` to `unstable`. A bug fix is made on `main` instead, and the sync carries it to `unstable`.
 3. Every push to `main` builds the zip into a draft release named `v<version>`. Start **Create/Update Release Draft** by hand when the push only changed `build.yaml`.
 4. Open the draft, check its notes and its zip, and publish it.
-5. The plugin's **Publish Plugin** workflow sends this repository a `plugin-released` event, and the stable and unstable manifests list the release.
+5. The plugin's **Publish Plugin** workflow sends this repository a `plugin-released` event, and the stable manifest lists the release.
 
 ### Unstable Release
 
