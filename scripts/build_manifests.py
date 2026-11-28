@@ -192,7 +192,7 @@ def main():
     stable, unstable = build(plugins, releases_of, cache)
 
     # Only zips still listed stay in the cache.
-    listed = {v["sourceUrl"] for p in unstable for v in p["versions"]}
+    listed = {v["sourceUrl"] for p in stable + unstable for v in p["versions"]}
     cache = {url: info for url, info in cache.items() if url in listed}
 
     os.makedirs(os.path.dirname(cache_path), exist_ok=True)
