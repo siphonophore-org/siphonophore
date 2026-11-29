@@ -76,6 +76,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.2026.5",
+        "changelog": "Unstable build from `9212652` on the unstable branch.\n\n## Changes\n- stolon 12.4.30, sidebar stays in view\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/zooid/releases/download/v12.4.2026.5/zooid-12.4.2026.5.zip",
+        "checksum": "7cbd640665b16c99a0c344711838a5b2",
+        "timestamp": "2026-11-29T05:22:41Z"
+      },
+      {
         "version": "12.4.2026.4",
         "changelog": "Unstable build from `e1775c8` on the unstable branch.\n\n## Changes\n- full disk scenario reads free space directly\n- provider asks under each source folder\n- one file per path across source folders\n- old mappings keep every folder when saved\n- priority scenario checks only its seeded rows\n- description says what zooid does\n- integration covers several source folders\n- fix folder fields, full width cards, retake shots\n- storage shows every server's pool space\n- mapping cards pick their folders and local folders\n- a mapping can take several source folders\n- scenarios set each connection's own offered list\n- pick default offered libraries, override per connection\n- workflow fixes from the audit\n- default offered libraries follow to connections\n- holdings name shared sources, fills resume next month\n- connections card colors servers and depots\n- cut is disconnect, editor says what each does\n- big checkboxes for switches and sync types\n- remove skip items watched by\n",
         "targetAbi": "12.4.0.0",
