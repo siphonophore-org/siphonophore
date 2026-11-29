@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.2026.7",
+        "changelog": "Unstable build from `00acf13` on the unstable branch.\n\n## Changes\n- stolon 12.4.30, sidebar stays in view\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.2026.7/necto-12.4.2026.7.zip",
+        "checksum": "2b3001e1d35add4f112f07d4dc038b45",
+        "timestamp": "2026-11-29T05:00:03Z"
+      },
+      {
         "version": "12.4.2026.6",
         "changelog": "Unstable build from `008580e` on the unstable branch.\n\n## Changes\n- add script duplicate, country last seen, migration docs\n",
         "targetAbi": "12.4.0.0",
