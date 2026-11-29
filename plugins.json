@@ -4,7 +4,7 @@
     "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
     "name": "Necto",
     "overview": "Tools to keep your Jellyfin server reachable, secure and healthy.",
-    "description": "Necto brings remote access, a WireGuard VPN, user management, scripts and storage monitoring into one plugin that runs entirely inside Jellyfin.",
+    "description": "Necto brings remote access, a reverse proxy, DDNS, a WireGuard VPN, groups and invites, requests and issues, scripts, custom pages and storage monitoring into one plugin that runs entirely inside Jellyfin, with one place for permissions and one place for notifications.",
     "category": "Administration",
     "imageUrl": "https://raw.githubusercontent.com/siphonophore-org/siphonophore/main/brand/necto/catalog.svg"
   },
