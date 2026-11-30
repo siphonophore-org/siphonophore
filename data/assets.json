@@ -173,5 +173,19 @@
     "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
     "version": "12.4.2026.9",
     "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/necto/releases/download/v12.4.2026.10/necto-12.4.2026.10.zip": {
+    "updated": "2026-11-30T22:57:31Z",
+    "checksum": "195a10e4791285616bce5651277b62a9",
+    "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
+    "version": "12.4.2026.10",
+    "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/necto/releases/download/v12.4.0.2/necto-12.4.0.2.zip": {
+    "updated": "2026-11-30T23:04:27Z",
+    "checksum": "9384e7798e093fcd8612d78930ffc3dc",
+    "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
+    "version": "12.4.0.2",
+    "targetAbi": "12.4.0.0"
   }
 }

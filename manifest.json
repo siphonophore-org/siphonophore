@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.0.2",
+        "changelog": "\n## Changed\n- A member's invite has no welcome message or links, since only administrators write those\n- An invite's name keeps up to 100 characters and its welcome message up to 2,000\n- Request progress, script run history, and VPN, Storage, and Scripts errors show in your language\n- Menu links take only http and https addresses\n- Page routes refuse link-local and cloud metadata addresses\n- Scheduled tasks sit in Jellyfin's own Application, Library, and Maintenance groups, with shorter names such as Update DDNS and Check outside access\n- A part inside a Settings section, such as Public IP under DDNS, sits indented under it\n- The Proxy page's Checks tab shows Memory as a size and each limit the proxy runs with on its own row, and Location database shows the day it was built\n- The Proxy page stops refreshing while every route is off, and Troubleshooting loads only the tools that are on and reads its counts again each time a section opens\n\n## Fixed\n- A member's invites kept making accounts after the member was deleted or lost Allow invites. They stop working, and deleting a member removes them\n- Saving Settings could undo a change made meanwhile, such as an invite locked by wrong PINs, a member's new invite, or a new group member. Groups and invites change only through their own routes\n- Saving Proxy settings could undo an address blocked or a country let through on the Visitors tab meanwhile\n- A refused certificate upload or route save could leave the new certificate files in place\n- Searching issues for words such as user or type matched every issue\n- Script secrets showed in history when a step used their URL or JSON form\n- Replacing the VPN sidecar while tunnels ran failed on Windows\n- A page whose head or body tag had attributes got its scripts before the doctype\n- Leaving Troubleshooting, Scripts, or Storage stopped their work only the first time, and the Invites presets tab broke after one visit\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.32, whose banner colors, downloadText, and createErrorScreen replace Necto's own copies\n- GET /Proxy/Status gives Limits, the connection, upload, and timeout limits the proxy runs with\n- GET /Groups/Users leaves out IsDisabled, InactiveDays, and LastActivityDate, which no page read\n- The Invites state filter no longer takes GroupExpired",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.0.2/necto-12.4.0.2.zip",
+        "checksum": "9384e7798e093fcd8612d78930ffc3dc",
+        "timestamp": "2026-11-30T23:06:22Z"
+      },
+      {
         "version": "12.4.0.1",
         "changelog": "\n## Changed\n- A member's invite at /invites makes one account, and its form has no Uses field. Only administrators make invites with more uses, in Invites",
         "targetAbi": "12.4.0.0",
