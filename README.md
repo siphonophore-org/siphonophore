@@ -28,13 +28,16 @@ https://repo.siphonophore.org/unstable
 
 Add only one of the two. Each lists only its own builds, and an unstable build always sorts after every stable release, so with both added Jellyfin offers the unstable builds.
 
-## Plugins
+## Projects
 
-| Plugin | Description |
-| --- | --- |
-| [Necto](https://github.com/siphonophore-org/necto) | Tools to keep your Jellyfin server reachable, secure and healthy. |
-| [Zooid](https://github.com/siphonophore-org/zooid) | Keeps your whole collection of Jellyfin servers in sync with one another. |
-| [Bract](https://github.com/siphonophore-org/bract) | Draws artwork for your library from your own video. |
+| | Project | What it does | Docs |
+| --- | --- | --- | --- |
+| <img src="brand/necto/logo.svg" width="40"> | [Necto](https://github.com/siphonophore-org/necto) | Tools to keep your Jellyfin server reachable, secure and healthy. | [necto.siphonophore.org](https://necto.siphonophore.org) |
+| <img src="brand/zooid/logo.svg" width="40"> | [Zooid](https://github.com/siphonophore-org/zooid) | Keeps your whole collection of Jellyfin servers in sync with one another. | [zooid.siphonophore.org](https://zooid.siphonophore.org) |
+| <img src="brand/bract/logo.svg" width="40"> | [Bract](https://github.com/siphonophore-org/bract) | Draws artwork for your library from your own video. | [bract.siphonophore.org](https://bract.siphonophore.org) |
+| <img src="brand/stolon/logo.svg" width="40"> | [Stolon](https://github.com/siphonophore-org/stolon) | Shared components and services for Siphonophore's Jellyfin plugins. It is a library the plugins build on, not a plugin to install. | |
+
+Necto, Zooid and Bract are the plugins the two channels list.
 
 ## Releasing
 
@@ -81,7 +84,9 @@ A plugin sends the event with this step, which needs a `SIPHONOPHORE_DISPATCH_TO
 
 `repo.siphonophore.org` is two Cloudflare redirect rules. `/stable` sends to `manifest.json` and `/unstable` to `manifest-unstable.json` on this repository's `main` branch. GitHub caches the raw files for up to five minutes, so a release can take that long to appear.
 
-To list a new plugin, add it to [plugins.json](plugins.json) with its repository, GUID and catalog details. Each release needs a plugin zip whose `meta.json` carries the same GUID and a `targetAbi`.
+To list a new plugin, add it to [plugins.json](plugins.json) with its repository, GUID and catalog details. Each release needs a plugin zip whose `meta.json` carries the same GUID and a `targetAbi`. A plugin shows in a channel once it has a release there.
+
+A new project also needs its artwork in [brand](brand), an entry in [data/brand.json](data/brand.json), a row in the tables on this page, and its card on the [organization profile](https://github.com/siphonophore-org/.github/tree/main/profile).
 
 ## Brand
 
