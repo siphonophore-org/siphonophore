@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.0.3",
+        "changelog": "\n## Fixed\n- Users the replaced User Management plugin left on its password provider could not sign in. Necto signs them in and moves them onto Jellyfin's own provider, or Necto's when password rules hold",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.0.3/necto-12.4.0.3.zip",
+        "checksum": "7e652a0e7fab1759d69e4f585a1686d6",
+        "timestamp": "2026-12-01T00:52:57Z"
+      },
+      {
         "version": "12.4.0.2",
         "changelog": "\n## Changed\n- A member's invite has no welcome message or links, since only administrators write those\n- An invite's name keeps up to 100 characters and its welcome message up to 2,000\n- Request progress, script run history, and VPN, Storage, and Scripts errors show in your language\n- Menu links take only http and https addresses\n- Page routes refuse link-local and cloud metadata addresses\n- Scheduled tasks sit in Jellyfin's own Application, Library, and Maintenance groups, with shorter names such as Update DDNS and Check outside access\n- A part inside a Settings section, such as Public IP under DDNS, sits indented under it\n- The Proxy page's Checks tab shows Memory as a size and each limit the proxy runs with on its own row, and Location database shows the day it was built\n- The Proxy page stops refreshing while every route is off, and Troubleshooting loads only the tools that are on and reads its counts again each time a section opens\n\n## Fixed\n- A member's invites kept making accounts after the member was deleted or lost Allow invites. They stop working, and deleting a member removes them\n- Saving Settings could undo a change made meanwhile, such as an invite locked by wrong PINs, a member's new invite, or a new group member. Groups and invites change only through their own routes\n- Saving Proxy settings could undo an address blocked or a country let through on the Visitors tab meanwhile\n- A refused certificate upload or route save could leave the new certificate files in place\n- Searching issues for words such as user or type matched every issue\n- Script secrets showed in history when a step used their URL or JSON form\n- Replacing the VPN sidecar while tunnels ran failed on Windows\n- A page whose head or body tag had attributes got its scripts before the doctype\n- Leaving Troubleshooting, Scripts, or Storage stopped their work only the first time, and the Invites presets tab broke after one visit\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.32, whose banner colors, downloadText, and createErrorScreen replace Necto's own copies\n- GET /Proxy/Status gives Limits, the connection, upload, and timeout limits the proxy runs with\n- GET /Groups/Users leaves out IsDisabled, InactiveDays, and LastActivityDate, which no page read\n- The Invites state filter no longer takes GroupExpired",
         "targetAbi": "12.4.0.0",
@@ -43,6 +51,14 @@
     "owner": "siphonophore",
     "category": "Administration",
     "versions": [
+      {
+        "version": "12.4.2.1",
+        "changelog": "\n## Developer\n- Uses Siphonophore.Stolon 12.4.32",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/zooid/releases/download/v12.4.2.1/zooid-12.4.2.1.zip",
+        "checksum": "240eda03772dd07f67a745186e7844a2",
+        "timestamp": "2026-12-01T00:51:31Z"
+      },
       {
         "version": "12.4.2.0",
         "changelog": "\n## Added\n- Join codes. A server makes a code, another server uses it once to connect, and every call between them is signed\n- Introductions. A server can introduce two of its connections, which connect without a code once both agree\n- Depots and the pool cache. Holders keep the most watched titles ahead of time and play them for servers that link to the source\n- Offered libraries. Settings > This server picks the libraries other servers may map, and each connection can pick its own\n- A library mapping can take several source folders, each with its own local folder\n- Storage shows the pool space of this server and every server it connects to\n- Every copy is checked against the source's piece list\n- Titles deleted here by hand stay deleted\n\n## Changed\n- Connections replace the Servers page. Disconnect and Block end a connection on both sides\n- Content, metadata and people sync. History, users and playlists no longer sync\n- Each connection reads, downloads and streams as its Plays as user\n- The queue is a table that shows each change's destination and state\n- Calls try each of a server's other addresses in order\n- The protocol changed. Update every server, then join each one again with a join code. Connections from 12.4.1 are removed, and the sync database starts fresh\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.30\n- Peer routes live under /zooid/peer and are signed. See the API page\n- The sync database is schema 2, readable by 2 and later\n- Settings are written to a working file and read back before they replace the saved file\n- The Docker pool covers depots, a reverse proxy, several source folders, and restarts",
