@@ -16,5 +16,14 @@
     "description": "Zooid connects Jellyfin servers with a join code and syncs content, metadata and people between them. Files arrive as copies or as links that stream, and depots keep the most watched titles close.",
     "category": "Administration",
     "imageUrl": "https://raw.githubusercontent.com/siphonophore-org/siphonophore/main/brand/zooid/catalog.svg"
+  },
+  {
+    "repo": "siphonophore-org/bract",
+    "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
+    "name": "Bract",
+    "overview": "Draws artwork for your library from your own video.",
+    "description": "Bract draws posters, thumbs, backdrops and text logos from frames of your own video, through designs you control. Profiles pick which images each kind of item gets.",
+    "category": "MoviesAndShows",
+    "imageUrl": "https://raw.githubusercontent.com/siphonophore-org/siphonophore/main/brand/bract/catalog.svg"
   }
 ]

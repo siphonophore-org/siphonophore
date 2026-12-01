@@ -34,6 +34,7 @@ Add only one of the two. Each lists only its own builds, and an unstable build a
 | --- | --- |
 | [Necto](https://github.com/siphonophore-org/necto) | Tools to keep your Jellyfin server reachable, secure and healthy. |
 | [Zooid](https://github.com/siphonophore-org/zooid) | Keeps your whole collection of Jellyfin servers in sync with one another. |
+| [Bract](https://github.com/siphonophore-org/bract) | Draws artwork for your library from your own video. |
 
 ## Releasing
 
@@ -91,6 +92,7 @@ To list a new plugin, add it to [plugins.json](plugins.json) with its repository
 | <img src="brand/siphonophore/logo.svg" width="40"> | Siphonophore | `#0B3D4F` |
 | <img src="brand/necto/logo.svg" width="40"> | Necto | `#00A4DC` |
 | <img src="brand/zooid/logo.svg" width="40"> | Zooid | `#AA5CC3` |
+| <img src="brand/bract/logo.svg" width="40"> | Bract | `#E0763A` |
 | <img src="brand/stolon/logo.svg" width="40"> | Stolon | `#6E7781` |
 
 | File | Use |

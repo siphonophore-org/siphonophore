@@ -23,6 +23,14 @@
     "card": { "size": "large", "lines": ["Keeps your whole collection of Jellyfin", "servers in sync with one another."] }
   },
   {
+    "key": "bract",
+    "name": "Bract",
+    "subtitle": "Part of the Siphonophore project",
+    "color": "#E0763A",
+    "gradient": ["#E0763A", "#8A3F17"],
+    "card": { "size": "large", "lines": ["Draws artwork for your library", "from your own video."] }
+  },
+  {
     "key": "stolon",
     "name": "Stolon",
     "subtitle": "Part of the Siphonophore project",

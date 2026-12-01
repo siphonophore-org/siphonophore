@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Bract">
+  <rect width="1920" height="1080" fill="#E0763A"/>
+  <svg x="600" y="180" width="720" height="720" viewBox="0 0 56 56"><rect width="56" height="56" rx="14" fill="#E0763A"/>
+  <path d="M28 9 C41 18 43 32 28 47 C13 32 15 18 28 9 Z" fill="#ffffff"/>
+  <path d="M28 19 V39 M28 27 L22 22 M28 27 L34 22 M28 34 L21 28 M28 34 L35 28" stroke="#E0763A" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
+</svg>
