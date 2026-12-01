@@ -34,7 +34,7 @@ Add only one of the two. Each lists only its own builds, and an unstable build a
 | --- | --- | --- | --- |
 | <img src="brand/necto/logo.svg" width="40"> | [Necto](https://github.com/siphonophore-org/necto) | Tools to keep your Jellyfin server reachable, secure and healthy. | [necto.siphonophore.org](https://necto.siphonophore.org) |
 | <img src="brand/zooid/logo.svg" width="40"> | [Zooid](https://github.com/siphonophore-org/zooid) | Keeps your whole collection of Jellyfin servers in sync with one another. | [zooid.siphonophore.org](https://zooid.siphonophore.org) |
-| <img src="brand/bract/logo.svg" width="40"> | [Bract](https://github.com/siphonophore-org/bract) | Draws artwork for your library from your own video. | [bract.siphonophore.org](https://bract.siphonophore.org) |
+| <img src="brand/bract/logo.svg" width="40"> | [Bract](https://github.com/siphonophore-org/bract) | Generates custom artwork for videos and folders in your Jellyfin library. | [bract.siphonophore.org](https://bract.siphonophore.org) |
 | <img src="brand/stolon/logo.svg" width="40"> | [Stolon](https://github.com/siphonophore-org/stolon) | Shared components and services for Siphonophore's Jellyfin plugins. It is a library the plugins build on, not a plugin to install. | |
 
 Necto, Zooid and Bract are the plugins the two channels list.

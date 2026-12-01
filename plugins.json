@@ -21,7 +21,7 @@
     "repo": "siphonophore-org/bract",
     "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
     "name": "Bract",
-    "overview": "Draws artwork for your library from your own video.",
+    "overview": "Generates custom artwork for videos and folders in your Jellyfin library.",
     "description": "Bract draws posters, thumbs, backdrops and text logos from frames of your own video, through designs you control. Profiles pick which images each kind of item gets.",
     "category": "MoviesAndShows",
     "imageUrl": "https://raw.githubusercontent.com/siphonophore-org/siphonophore/main/brand/bract/catalog.svg"

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="436" height="216" viewBox="0 0 436 216" role="img" aria-label="Bract: Draws artwork for your library from your own video.">
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="216" viewBox="0 0 436 216" role="img" aria-label="Bract: Generates custom artwork for videos and folders in your Jellyfin library.">
   <style>
     .card { fill: #ffffff; stroke: #d1d9e0; }
     .name { fill: #1f2328; }
@@ -16,7 +16,7 @@
   <path d="M28 9 C41 18 43 32 28 47 C13 32 15 18 28 9 Z" fill="#ffffff"/>
   <path d="M28 19 V39 M28 27 L22 22 M28 27 L34 22 M28 34 L21 28 M28 34 L35 28" stroke="#E0763A" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
   <text class="name" x="28" y="128" font-size="28" font-weight="600">Bract</text>
-  <text class="text" x="28" y="158" font-size="16">Draws artwork for your library</text>
-  <text class="text" x="28" y="180" font-size="16">from your own video.</text>
+  <text class="text" x="28" y="158" font-size="16">Generates custom artwork for videos</text>
+  <text class="text" x="28" y="180" font-size="16">and folders in your Jellyfin library.</text>
   </g>
 </svg>
