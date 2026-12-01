@@ -108,6 +108,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.2026.9",
+        "changelog": "Unstable build from `54ac29f` on the unstable branch.\n\n## Changes\n- note the manual manifest rebuild in the release guide\n- set the release to 12.4.2.2\n- reload sync tables each time a tool shows\n- let the address lock take host names\n- make every bulk button a stolon button\n- note the manifest cache in the release guide\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/zooid/releases/download/v12.4.2026.9/zooid-12.4.2026.9.zip",
+        "checksum": "e4a94b1e9ec17446b44db2d659e4c42a",
+        "timestamp": "2026-12-01T05:40:59Z"
+      },
+      {
         "version": "12.4.2026.8",
         "changelog": "Unstable build from `0d5b9a7` on the unstable branch.\n\n## Changes\n- set the release to 12.4.2.1\n- retake screenshots and fold release lessons into skills\n- raise stolon to 12.4.32\n- keep unstable databases already in the new layout\n- set the release to 12.4.2.0\n- start 12.4.1 databases fresh, docs match the code\n",
         "targetAbi": "12.4.0.0",
