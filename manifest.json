@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.1.2",
+        "changelog": "\n## Changed\n- The send cards, Send log, and Browsers are in Troubleshooting under Notifications, where the Dashboard card opens. Keep sends for (days) stays in Settings\n- Share your server is at the top of the Dashboard, above the cards, while the proxy has an address to share\n- The Dashboard's Notifications card shows its sends by status, in the Send log's colors\n- The Send log, its filter, and its cards show Sent, Skipped, Waiting, and Failed, and a Jellyfin message that waits for an app shows as Waiting in the table\n\n## Fixed\n- An event for a user with no browser turned on was written to the Send log as Failed. It shows as Skipped, and Test still says so\n\n## Developer\n- GET /Notifications/Log gives each send a Status, which is Sent, Skipped, Waiting, or Failed",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.1.2/necto-12.4.1.2.zip",
+        "checksum": "2794ee32d88cc09bd7061a0cd1bb4039",
+        "timestamp": "2026-12-02T20:40:52Z"
+      },
+      {
         "version": "12.4.1.1",
         "changelog": "\n## Changed\n- A browser notification shows the title over a short line, such as Requested by Jane or In the library\n- The password rules provider is named Necto in a user's Authentication provider list\n\n## Fixed\n- Tapping a browser notification in the installed Requests or Issues app opened an empty file. It opens the title's page\n- The Authentication provider list showed Necto password rules twice. It shows one provider\n\n## Developer\n- NectoEvent has PushTitle and PushBody, the words a browser notification shows in place of the title and text\n- The provider that answered for the User Management plugin is removed. Apply password rules moves a user left on its id to Jellyfin's own provider",
         "targetAbi": "12.4.0.0",

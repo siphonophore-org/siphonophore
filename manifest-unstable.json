@@ -9,6 +9,22 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.2026.16",
+        "changelog": "Unstable build from `45e4193` on the unstable branch.\n\n## Changes\n- Set the release to 12.4.1.2\n- put share your server above the dashboard cards\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.2026.16/necto-12.4.2026.16.zip",
+        "checksum": "edd6c4c27f37301e5fe67927c25d76ff",
+        "timestamp": "2026-12-02T20:42:54Z"
+      },
+      {
+        "version": "12.4.2026.15",
+        "changelog": "Unstable build from `26d88dd` on the unstable branch.\n\n## Changes\n- open notifications from its dashboard card\n- send log statuses, move it to troubleshooting\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.2026.15/necto-12.4.2026.15.zip",
+        "checksum": "a9ad3af1c7dbd25ea9d39a4ea5e50959",
+        "timestamp": "2026-12-02T18:33:27Z"
+      },
+      {
         "version": "12.4.2026.14",
         "changelog": "Unstable build from `dcb3d93` on the unstable branch.\n\n## Changes\n- Set the release to 12.4.1.1\n- drop legacy provider, tidy push text and links\n",
         "targetAbi": "12.4.0.0",
