@@ -215,6 +215,14 @@
     "category": "MoviesAndShows",
     "versions": [
       {
+        "version": "12.4.2026.2",
+        "changelog": "Unstable build from `22fc1a9` on the unstable branch.\n\n## Changes\n- set the release to 12.4.0.0\n- retake the profiles screenshot\n- speed up previews, picker tiles and scans\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/bract/releases/download/v12.4.2026.2/bract-12.4.2026.2.zip",
+        "checksum": "21ecb6d91ed935010bd11dfb6404fd42",
+        "timestamp": "2026-12-02T02:07:04Z"
+      },
+      {
         "version": "12.4.2026.1",
         "changelog": "Unstable build from `03c69b3` on the unstable branch.\n\n## Changes\n- import an artwork generator export in settings\n- render demo images in a workflow\n- skip the ci stolon checkout in the spelling test\n- fix a sentence in the docs intro\n- reword the bract description\n- bract from artwork generator on stolon\n",
         "targetAbi": "12.4.0.0",
