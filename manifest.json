@@ -148,5 +148,24 @@
         "timestamp": "2026-11-27T01:30:46Z"
       }
     ]
+  },
+  {
+    "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
+    "name": "Bract",
+    "overview": "Generates custom artwork for videos and folders in your Jellyfin library.",
+    "description": "Bract draws posters, thumbs, backdrops and text logos from frames of your own video, through designs you control. Profiles pick which images each kind of item gets.",
+    "imageUrl": "https://raw.githubusercontent.com/siphonophore-org/siphonophore/main/brand/bract/catalog.svg",
+    "owner": "siphonophore",
+    "category": "MoviesAndShows",
+    "versions": [
+      {
+        "version": "12.4.0.0",
+        "changelog": "\n## Added\n- Bract, the Siphonophore plugin that carries Artwork Generator forward\n- A Dashboard that shows which libraries draw with Bract, and the designs, logo designs, profiles and fonts it draws with\n- A Square shape beside Portrait and Landscape, always 1 to 1, with its own frame in Live preview\n- Import in Settings takes an Artwork Generator export and brings its settings, designs, logo designs and profiles across\n\n## Changed\n- Every tool sits in one page with a sidebar\n- Edit Images shows a small copy of each choice on its tile, so the dialog loads faster\n- Live preview, grid designs and library scans use less time and memory\n\n## Developer\n- Built on Stolon\n- The Render Demo Images workflow renders docs/examples and commits the images that changed to unstable",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/bract/releases/download/v12.4.0.0/bract-12.4.0.0.zip",
+        "checksum": "e74f66abd638393a2923b959ac09d133",
+        "timestamp": "2026-12-02T01:52:34Z"
+      }
+    ]
   }
 ]
