@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.2026.14",
+        "changelog": "Unstable build from `dcb3d93` on the unstable branch.\n\n## Changes\n- Set the release to 12.4.1.1\n- drop legacy provider, tidy push text and links\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.2026.14/necto-12.4.2026.14.zip",
+        "checksum": "e3c58e6314a26ab83d7382cd8009bd9a",
+        "timestamp": "2026-12-02T08:36:13Z"
+      },
+      {
         "version": "12.4.2026.13",
         "changelog": "Unstable build from `9c22e3f` on the unstable branch.\n\n## Changes\n- Set the release to 12.4.1.0\n- sum country refusals once a day at midnight\n",
         "targetAbi": "12.4.0.0",

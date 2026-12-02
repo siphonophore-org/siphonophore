@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.1.1",
+        "changelog": "\n## Changed\n- A browser notification shows the title over a short line, such as Requested by Jane or In the library\n- The password rules provider is named Necto in a user's Authentication provider list\n\n## Fixed\n- Tapping a browser notification in the installed Requests or Issues app opened an empty file. It opens the title's page\n- The Authentication provider list showed Necto password rules twice. It shows one provider\n\n## Developer\n- NectoEvent has PushTitle and PushBody, the words a browser notification shows in place of the title and text\n- The provider that answered for the User Management plugin is removed. Apply password rules moves a user left on its id to Jellyfin's own provider",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.1.1/necto-12.4.1.1.zip",
+        "checksum": "30f413150796b0d81051eae93806e957",
+        "timestamp": "2026-12-02T08:34:35Z"
+      },
+      {
         "version": "12.4.1.0",
         "changelog": "\n## Changed\n- Necto is the official release that replaces the original plugins: Requests, User Management, Remote Access, WireGuard, Scripts, Custom Pages and Storage Manager. Each of those is retired\n- Each proxy route hides from search engines unless Hide from search engines is turned off, with a no-index header, its own robots.txt, and search engine and AI crawlers refused\n- Connections the country rules refuse are summed once a day at midnight in Connections refused by country. Connections refused stays hourly for the rest\n- The looks-local notice on the Proxy page can be dismissed, and stays away while visitors keep arriving from the same address\n- Add relay address in Troubleshooting is filled with the address visitors arrive from\n- Wildcard certificate notes that it keeps route names out of public certificate logs\n- Each tool's switch in Settings is a large card that shows when the tool is on\n\n## Developer\n- GET /Proxy/Status gives LocalNoticeDismissed, and POST /Proxy/LocalNotice/Dismiss hides the looks-local notice\n- Uses Siphonophore.Stolon 12.4.33",
         "targetAbi": "12.4.0.0",
