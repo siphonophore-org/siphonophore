@@ -92,6 +92,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.4.0",
+        "changelog": "\n## Added\n- Manage, for a server that names this one as its Manager. Its cache settings, its pool cache, and its connections can be changed from this server's Connections page, and its row shows a Managed badge\n- Fill pool cache, a scheduled task that fills the pool cache every day at 6:00, up to Files per run and Size per run (GB)\n\n## Changed\n- A link's session on the source shows no playback controls. Only the server that holds the link controls its own viewers\n- Sync content reads what each connection's pool cache holds, and Fill pool cache does the filling\n- A title swapped out of a full pool cache stays until its replacement is about to fill\n- A connection's rank shows as a round badge before its name\n\n## Developer\n- Adds the signed routes GET /zooid/manage, POST /zooid/manage/cache, POST /zooid/manage/connections/{serverid}, GET /zooid/manage/connections/{serverid}/libraries, and POST /zooid/manage/notice, and the administrator routes under /zooid/managed\n- Removes POST /zooid/peer/control\n- Fill pool cache runs as the visible task ZooidPool, and Sync content reads holdings in the hidden step ZooidHoldings",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/zooid/releases/download/v12.4.4.0/zooid-12.4.4.0.zip",
+        "checksum": "64e4ea86983dfb92b64e5accd41d208d",
+        "timestamp": "2026-12-03T06:55:02Z"
+      },
+      {
         "version": "12.4.3.1",
         "changelog": "\n## Changed\n- Scheduled Tasks lists a task only while a sync type it serves is on, without a restart",
         "targetAbi": "12.4.0.0",
