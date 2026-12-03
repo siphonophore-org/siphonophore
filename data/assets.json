@@ -362,5 +362,12 @@
     "guid": "d25d4326-c40f-450a-95d1-377254a318ac",
     "version": "12.4.4.0",
     "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/zooid/releases/download/v12.4.4.1/zooid-12.4.4.1.zip": {
+    "updated": "2026-12-03T08:39:21Z",
+    "checksum": "ba087f006a2672a45781eceadc83dfce",
+    "guid": "d25d4326-c40f-450a-95d1-377254a318ac",
+    "version": "12.4.4.1",
+    "targetAbi": "12.4.0.0"
   }
 }
