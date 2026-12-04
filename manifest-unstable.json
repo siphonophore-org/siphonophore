@@ -263,6 +263,14 @@
     "category": "MoviesAndShows",
     "versions": [
       {
+        "version": "12.4.2026.3",
+        "changelog": "Unstable build from `3a6b6c2` on the unstable branch.\n\n## Changes\n- put the logo on every design\n- add word art demos and extra logo designs\n- add word art to logos and titles\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/bract/releases/download/v12.4.2026.3/bract-12.4.2026.3.zip",
+        "checksum": "3451601d62cfed736bb13163c1dbb904",
+        "timestamp": "2026-12-04T21:36:05Z"
+      },
+      {
         "version": "12.4.2026.2",
         "changelog": "Unstable build from `22fc1a9` on the unstable branch.\n\n## Changes\n- set the release to 12.4.0.0\n- retake the profiles screenshot\n- speed up previews, picker tiles and scans\n",
         "targetAbi": "12.4.0.0",
