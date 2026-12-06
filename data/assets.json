@@ -390,5 +390,33 @@
     "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
     "version": "12.4.1.0",
     "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/necto/releases/download/v12.4.2026.18/necto-12.4.2026.18.zip": {
+    "updated": "2026-12-06T00:18:34Z",
+    "checksum": "8a45d9dc6d08d97a4ade2e32f92ad7b3",
+    "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
+    "version": "12.4.2026.18",
+    "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/necto/releases/download/v12.4.1.4/necto-12.4.1.4.zip": {
+    "updated": "2026-12-06T00:22:49Z",
+    "checksum": "f481aece39455bd02980cbcaf1aed6f4",
+    "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
+    "version": "12.4.1.4",
+    "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/bract/releases/download/v12.4.2026.4/bract-12.4.2026.4.zip": {
+    "updated": "2026-12-06T00:22:57Z",
+    "checksum": "cdf65f62d9efe712005badba72092292",
+    "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
+    "version": "12.4.2026.4",
+    "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/bract/releases/download/v12.4.1.1/bract-12.4.1.1.zip": {
+    "updated": "2026-12-06T00:24:25Z",
+    "checksum": "002688658ba3943616c0ff20974894a5",
+    "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
+    "version": "12.4.1.1",
+    "targetAbi": "12.4.0.0"
   }
 }

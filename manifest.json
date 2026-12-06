@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.1.4",
+        "changelog": "\n## Fixed\n- A server restart that took its full shutdown time logged \"Failure while stopping the server\" and left WireGuard tunnels running. The tunnels stop with the server however long it takes\n\n## Developer\n- Stopping the tunnels waits at most 5 seconds for an apply in progress and does not take the host's shutdown token",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.1.4/necto-12.4.1.4.zip",
+        "checksum": "f481aece39455bd02980cbcaf1aed6f4",
+        "timestamp": "2026-12-06T00:24:35Z"
+      },
+      {
         "version": "12.4.1.3",
         "changelog": "\n## Changed\n- Scheduled Tasks lists a tool's tasks only while the tool is on, without a restart\n\n## Developer\n- The Quick Connect limit test runs on its own clock",
         "targetAbi": "12.4.0.0",
@@ -206,6 +214,14 @@
     "owner": "siphonophore",
     "category": "MoviesAndShows",
     "versions": [
+      {
+        "version": "12.4.1.1",
+        "changelog": "\n## Added\n- Behind the logo and Behind the graphic on every design, which draw a drop shadow or a soft bloom behind it in a color you pick, so it stands out from the picture. Both are off by default\n\n## Developer\n- Logo examples with a drop shadow and a bloom sit in docs/examples/WithLogo",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/bract/releases/download/v12.4.1.1/bract-12.4.1.1.zip",
+        "checksum": "002688658ba3943616c0ff20974894a5",
+        "timestamp": "2026-12-06T00:25:17Z"
+      },
       {
         "version": "12.4.1.0",
         "changelog": "\n## Added\n- Show the logo on every design, in a Logo section with its position, alignment and height\n- When there is no logo draws nothing or the name as a text logo, with a Text logo design from Logos and all of its style\n- A Style section for logo designs. Warp bends the lettering into an arch, a wave, a rise, a valley or a bulge, or one picked by the name, and Effect adds a hard shadow, a long shadow, an extrude, a glow or neon\n- Letter spacing (%) and Small linking words for logo designs, which set words such as of and the smaller and lift a leading The above the name\n- Gradient and Metallic for Letters filled with, on logo designs and on the title and subtitle of a design\n- Outline and Effect for the title and subtitle of a design, and the subtitle Effect on the cut letters of Cutout\n- Picked by name for Color from, which gives each show a palette of its own from its name\n- A second and third logo design on the Logo cells in Profiles, offered in Edit Images\n\n## Changed\n- The Logo style is gone. A design that used it opens as Standard with Show the logo on\n- The logo and the static graphic keep clear of the text, its shadow or glow, the sash on Striped, the numeral on Numeral and the poster panel on Split\n- A logo with a warp or Small linking words keeps each linking word on the line of the word it joins\n- Title case keeps words such as of and the lowercase after the first word when Small linking words is on\n\n## Developer\n- PosterStyle.Logo is read from stored designs only and is left out of every style list\n- Each poster style reports every area its text uses through MeasureTypography, and the logo takes the largest clear area for its shape\n- Logo examples render from docs/examples/Logos, and word art and logo examples for designs sit in docs/examples/WordArt and docs/examples/WithLogo\n- The screenshot kit takes a Designs-Logo shot of the Logo section",
