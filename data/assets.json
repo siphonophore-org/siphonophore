@@ -453,5 +453,19 @@
     "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
     "version": "12.4.2.0",
     "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/zooid/releases/download/v12.4.4.2/zooid-12.4.4.2.zip": {
+    "updated": "2026-12-08T16:50:08Z",
+    "checksum": "f2fdffed287ca8d8ab889a1154277004",
+    "guid": "d25d4326-c40f-450a-95d1-377254a318ac",
+    "version": "12.4.4.2",
+    "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/bract/releases/download/v12.4.1.2/bract-12.4.1.2.zip": {
+    "updated": "2026-12-08T15:43:12Z",
+    "checksum": "cdbd641ed932e66fe06f5e5db39f6fda",
+    "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
+    "version": "12.4.1.2",
+    "targetAbi": "12.4.0.0"
   }
 }

@@ -108,6 +108,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.4.2",
+        "changelog": "\n## Fixed\n- A file whose piece list could not be saved stopped this server from making piece lists for every other file until a restart. Each file that fails is skipped and the rest are hashed\n- A library scan opened the sync database for every item it added. Zooid opens it only when moved watch state waits\n- Jellyfin's startup waited while Zooid tidied the link cache and the parked changes. Both run once the server has started\n- A server that stopped while links took their media info from the source waited on those requests. They stop with the server\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.37, whose pollers pause while the browser tab is hidden",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/zooid/releases/download/v12.4.4.2/zooid-12.4.4.2.zip",
+        "checksum": "f2fdffed287ca8d8ab889a1154277004",
+        "timestamp": "2026-12-08T16:52:46Z"
+      },
+      {
         "version": "12.4.4.1",
         "changelog": "\n## Fixed\n- A Books library synced nothing, since Content sync never listed audiobooks or ebooks. Content sync copies them, Metadata sync scans them, and the Library filter lists them with their folders\n\n## Developer\n- The pool tests a Books library with an audiobook and an ebook",
         "targetAbi": "12.4.0.0",
@@ -222,6 +230,14 @@
     "owner": "siphonophore",
     "category": "MoviesAndShows",
     "versions": [
+      {
+        "version": "12.4.1.2",
+        "changelog": "\n## Fixed\n- The Profiles tool loaded every series, film, video, collection, and folder in the library when it opened. It reads back only the assigned items, and searches the server as you type\n- A refresh of a large library could draw many images at once and hold a lot of memory. Bract draws as many at once as half the server's cores, and never more than four\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.37\n- The Microsoft.Extensions packages are for compiling only and never ship beside the plugin",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/bract/releases/download/v12.4.1.2/bract-12.4.1.2.zip",
+        "checksum": "cdbd641ed932e66fe06f5e5db39f6fda",
+        "timestamp": "2026-12-08T15:45:06Z"
+      },
       {
         "version": "12.4.1.1",
         "changelog": "\n## Added\n- Behind the logo and Behind the graphic on every design, which draw a drop shadow or a soft bloom behind it in a color you pick, so it stands out from the picture. Both are off by default\n\n## Developer\n- Logo examples with a drop shadow and a bloom sit in docs/examples/WithLogo",
