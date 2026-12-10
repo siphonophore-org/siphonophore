@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.2.1",
+        "changelog": "\n## Fixed\n- Choosing a file for Certificate or Private key under Upload a certificate on a Proxy route did nothing in Chrome and Edge, though dragging a file in worked. The chosen file loads\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.38, whose file and image pickers read the chosen files before clearing the input",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.2.1/necto-12.4.2.1.zip",
+        "checksum": "3c474494420bd7fae6fb321d2587332b",
+        "timestamp": "2026-12-10T03:17:22Z"
+      },
+      {
         "version": "12.4.2.0",
         "changelog": "\n## Added\n- Send notification, a Scripts step that sends a title and message to the administrators through Notifications, such as a browser push. Put it last to hear when a script finishes\n\n## Changed\n- The request page uses the same header, drawer, user menu, and search as the other Necto user pages, matched to the web client\n- Notifications no longer has an Activity log channel, since every tool already writes its own activity log entries\n\n## Fixed\n- Jellyfin read the whole library into memory for Requests a few seconds after every start, even with Requests off. It reads it only once Requests is on\n- A script that runs once for each library item loaded every item of its item kinds at once. It reads them a page at a time and stops at Most runs per event\n- Formatting a disk could wait without end when the system's disk service did not answer. It stops waiting after the disk check's time limit\n- The invites page's user menu left out Notifications until the page finished loading. It shows it from the start\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.37, whose pollers pause while the browser tab is hidden and whose web client shell runs the request page\n- The request page is necto_requests_page.html, .js, and .css on Stolon's web client shell, and WebAssetCache is gone\n- NotificationTarget.ActivityLog is removed. NotificationChannelKind.ActivityLog stays only so stored settings read, and the normalizer drops that channel\n- Scripts steps take the SendNotification type, which sends the scripts.notification event",
         "targetAbi": "12.4.0.0",
