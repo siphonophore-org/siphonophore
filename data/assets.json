@@ -467,5 +467,12 @@
     "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
     "version": "12.4.1.2",
     "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/bract/releases/download/v12.4.1.3/bract-12.4.1.3.zip": {
+    "updated": "2026-12-10T02:59:58Z",
+    "checksum": "01cbc10b09dae4410df20ff414ae09ff",
+    "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
+    "version": "12.4.1.3",
+    "targetAbi": "12.4.0.0"
   }
 }

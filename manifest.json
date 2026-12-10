@@ -231,6 +231,14 @@
     "category": "MoviesAndShows",
     "versions": [
       {
+        "version": "12.4.1.3",
+        "changelog": "\n## Fixed\n- Selecting fonts under Fonts in Settings by clicking the drop area did nothing in Chrome, Edge, and other Chromium browsers, so only dropping files worked. A click opens the file picker and adds the chosen fonts\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.38",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/bract/releases/download/v12.4.1.3/bract-12.4.1.3.zip",
+        "checksum": "01cbc10b09dae4410df20ff414ae09ff",
+        "timestamp": "2026-12-10T03:01:00Z"
+      },
+      {
         "version": "12.4.1.2",
         "changelog": "\n## Fixed\n- The Profiles tool loaded every series, film, video, collection, and folder in the library when it opened. It reads back only the assigned items, and searches the server as you type\n- A refresh of a large library could draw many images at once and hold a lot of memory. Bract draws as many at once as half the server's cores, and never more than four\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.37\n- The Microsoft.Extensions packages are for compiling only and never ship beside the plugin",
         "targetAbi": "12.4.0.0",
