@@ -116,6 +116,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.5.0",
+        "changelog": "\n## Added\n- Compatibility mode, for links. A player that streams with no token, such as Kodi with JellyCon or some Android players, plays a link as the user whose signed-in play opened its play session. A source allows it per connection under Linking, and the linking server sets Disabled, Cached only, or Enabled under Settings\n\n## Changed\n- Compatibility mode streams from a source only when both servers run this release. A source on an earlier release counts as not allowing it, and its links play for such players only from the link cache\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.38, which reads picked files before it clears the file input\n- The answer to POST /zooid/peer/stream/check carries Compatibility. The protocol is unchanged\n- A pool scenario streams a link with no token under each compatibility mode. The pool runs as the compose project zooidpool",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/zooid/releases/download/v12.4.5.0/zooid-12.4.5.0.zip",
+        "checksum": "f74038807359ce434aa965264eb7c1ef",
+        "timestamp": "2026-12-10T22:15:04Z"
+      },
+      {
         "version": "12.4.4.2",
         "changelog": "\n## Fixed\n- A file whose piece list could not be saved stopped this server from making piece lists for every other file until a restart. Each file that fails is skipped and the rest are hashed\n- A library scan opened the sync database for every item it added. Zooid opens it only when moved watch state waits\n- Jellyfin's startup waited while Zooid tidied the link cache and the parked changes. Both run once the server has started\n- A server that stopped while links took their media info from the source waited on those requests. They stop with the server\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.37, whose pollers pause while the browser tab is hidden",
         "targetAbi": "12.4.0.0",
