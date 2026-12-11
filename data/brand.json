@@ -34,9 +34,9 @@
     "key": "pneuma",
     "name": "Pneuma",
     "subtitle": "Part of the Siphonophore project",
-    "color": "#AA5CC3",
-    "gradient": ["#AA5CC3", "#3B2A6B"],
-    "card": { "size": "large", "lines": ["A clean Kodi skin for Jellyfin, with", "rows, pages and a player of its own."] }
+    "color": "#30A46C",
+    "gradient": ["#30A46C", "#145C3A"],
+    "card": { "size": "slim", "lines": ["A clean Kodi skin for Jellyfin, with rows, pages and a player of its own."] }
   },
   {
     "key": "stolon",
