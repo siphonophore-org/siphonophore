@@ -100,13 +100,14 @@ def card(project):
     lines = [html.escape(line) for line in project["card"]["lines"]]
     label = f'{name}: {" ".join(lines)}'
     if project["card"]["size"] == "half":
-        # Half the profile's width, so two sit on one row: the logo, with the name and its lines beside it.
-        body = "\n".join(f'  <text class="text" x="92" y="{64 + 20 * i}" font-size="15">{line}</text>' for i, line in enumerate(lines))
-        return f"""<svg xmlns="http://www.w3.org/2000/svg" width="654" height="120" viewBox="0 0 654 120" role="img" aria-label="{label}">
+        # Half the profile's width, so two sit on one row: the logo, with the name and its lines beside it,
+        # at the same type sizes as the tiles above them.
+        body = "\n".join(f'  <text class="text" x="104" y="{70 + 22 * i}" font-size="16">{line}</text>' for i, line in enumerate(lines))
+        return f"""<svg xmlns="http://www.w3.org/2000/svg" width="654" height="136" viewBox="0 0 654 136" role="img" aria-label="{label}">
 {CARD_STYLE}  <g transform="translate(8 8)">
-  <rect class="card" x="0.5" y="0.5" width="637" height="103" rx="14"/>
-  {nest(project["key"], 24, 28, 48, "card")}
-  <text class="name" x="92" y="39" font-size="22" font-weight="600">{name}</text>
+  <rect class="card" x="0.5" y="0.5" width="637" height="119" rx="14"/>
+  {nest(project["key"], 28, 32, 56, "card")}
+  <text class="name" x="104" y="44" font-size="26" font-weight="600">{name}</text>
 {body}
   </g>
 </svg>
