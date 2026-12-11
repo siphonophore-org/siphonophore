@@ -36,7 +36,7 @@
     "subtitle": "Part of the Siphonophore project",
     "color": "#30A46C",
     "gradient": ["#30A46C", "#145C3A"],
-    "card": { "size": "slim", "lines": ["A clean Kodi skin for Jellyfin, with rows, pages and a player of its own."] }
+    "card": { "size": "half", "lines": ["A clean Kodi skin for Jellyfin, with rows,", "pages and a player of its own."] }
   },
   {
     "key": "stolon",
@@ -44,6 +44,6 @@
     "subtitle": "Part of the Siphonophore project",
     "color": "#6E7781",
     "gradient": ["#7D8792", "#3A4048"],
-    "card": { "size": "slim", "lines": ["Shared components and services for Siphonophore's Jellyfin plugins."] }
+    "card": { "size": "half", "lines": ["Shared components and services", "for Siphonophore's Jellyfin plugins."] }
   }
 ]
