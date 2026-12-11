@@ -31,6 +31,14 @@
     "card": { "size": "large", "lines": ["Generates custom artwork for videos", "and folders in your Jellyfin library."] }
   },
   {
+    "key": "pneuma",
+    "name": "Pneuma",
+    "subtitle": "Part of the Siphonophore project",
+    "color": "#AA5CC3",
+    "gradient": ["#AA5CC3", "#3B2A6B"],
+    "card": { "size": "large", "lines": ["A clean Kodi skin for Jellyfin, with", "rows, pages and a player of its own."] }
+  },
+  {
     "key": "stolon",
     "name": "Stolon",
     "subtitle": "Part of the Siphonophore project",
