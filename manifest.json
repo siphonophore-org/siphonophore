@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.2.3",
+        "changelog": "\n## Changed\n- Custom page stores are kept in a database, so saving a record costs the same however full its store is. Each store moves over the first time it is read, and its old file stays beside it with .imported added to its name. An earlier version of Necto does not see the moved records\n- Turning Scripts on or off takes effect at once, and Scripts costs almost nothing while it is off\n\n## Fixed\n- A full list of known devices was cleared, so every device looked new and set off its notifications and scripts again. Only the device away the longest is dropped\n- A certificate authority that stopped answering left a certificate request hanging. The request ends as a failed attempt\n- A new HTTPS connection could wait while certificates were read from disk. Connections keep using the loaded certificates meanwhile\n- Visitors, bans, and request details could fail to load on a busy server, when a list changed while it was being sorted\n- Matching requests against a library that changed during the read could miss a title\n- Unusually large answers from Radarr, Sonarr, Lidarr, TMDb, and script commands were read whole into memory. Each has a limit\n- A location database download kept running after Jellyfin began to stop. It ends with the server\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.39, whose limiters, worker, process runner, address checks, and SQLite connections replace local copies\n- The notification log is saved in batches, 2 seconds after a change and when the server stops\n- The build fails on calls that block a thread and on text formatted without a culture",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.2.3/necto-12.4.2.3.zip",
+        "checksum": "f57ba8c65d7480cae12dd167305d9da4",
+        "timestamp": "2026-12-23T07:26:40Z"
+      },
+      {
         "version": "12.4.2.2",
         "changelog": "\n## Fixed\n- Turning on Enable VPN could not download wireguard-go, because the release it came from was gone. Each Necto release now carries its own wireguard-go, and Necto downloads it from there, still only when VPN is turned on\n\n## Developer\n- wgsidecar is built, tested and attached by the release workflows, and the separate Release wgsidecar workflow is removed",
         "targetAbi": "12.4.0.0",
@@ -249,11 +257,19 @@
     "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
     "name": "Bract",
     "overview": "Generates custom artwork for videos and folders in your Jellyfin library.",
-    "description": "Bract draws posters, thumbs, backdrops and text logos from frames of your own video, through designs you control. Profiles pick which images each kind of item gets.",
+    "description": "Bract draws posters, thumbs, backdrops and text logos from frames of your own video, or from the posters you already have, through designs you control. Profiles pick which images each kind of item gets.",
     "imageUrl": "https://raw.githubusercontent.com/siphonophore-org/siphonophore/main/brand/bract/catalog.svg",
     "owner": "siphonophore",
     "category": "MoviesAndShows",
     "versions": [
+      {
+        "version": "12.4.2.0",
+        "changelog": "\n## Added\n- Posters of its items, a canvas background for collections, folders, and playlists. It lays out the posters of what they hold as a Wall, a Fan, or a Row, with a Number of posters and a Poster gap, and works with every style. No video is read\n- Playlists. A profile can draw a playlist's primary image, thumb, logo, and backdrop, from its videos or their posters. They are off until turned on, and their primary image is square to start with. Music playlists keep the artwork Jellyfin gives them\n- Movie subtitle, Series subtitle, and Collection subtitle, under Subtitle in Designs. A movie can show its year, runtime, or genre, a series its year, years, number of seasons, or genre, and a collection, folder, or playlist its number of items, years, or genre. Existing designs draw what they did before\n- Three example designs that draw a collection, a playlist, and a folder from posters\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.39, whose expiring map and file store replace local code\n- Services are registered with Jellyfin's container, and uploaded fonts arrive as a multipart form instead of base64 in JSON\n- The build fails on calls that block a thread",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/bract/releases/download/v12.4.2.0/bract-12.4.2.0.zip",
+        "checksum": "cc235d12651c707df9d2d158c178ee99",
+        "timestamp": "2026-12-23T07:16:43Z"
+      },
       {
         "version": "12.4.1.3",
         "changelog": "\n## Fixed\n- Selecting fonts under Fonts in Settings by clicking the drop area did nothing in Chrome, Edge, and other Chromium browsers, so only dropping files worked. A click opens the file picker and adds the chosen fonts\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.38",
