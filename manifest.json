@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.3.1",
+        "changelog": "\n## Changed\n- Recommended for you is worked out once a day for each user by Refresh request discovery, so what they watch today counts from the next run\n- The request page shows its last seen rows at once in a new tab while it reads them again\n\n## Fixed\n- The request page waited on TMDb for Recommended for you before it showed any row, 15 seconds or more when TMDb did not answer. The other rows show without waiting for it",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.3.1/necto-12.4.3.1.zip",
+        "checksum": "729d2ef52bbbee8b380efa809634179d",
+        "timestamp": "2026-12-23T22:17:13Z"
+      },
+      {
         "version": "12.4.3.0",
         "changelog": "\n## Added\n- Security holds a new device until the member or an administrator approves it, for password sign-ins and Quick Connect. Each group sets who approves. It is off until you turn it on in Settings, and administrators are never held. Turn it off before you uninstall Necto\n- The security page at /security/ lets a member enter a Quick Connect code, approve new devices, remove devices they no longer use, and see blocked ones. An administrator sees every sign-in they can approve there. It installs as an app\n- The Security tool lists every waiting sign-in and every device, and unblocks denied ones\n- The members' invites page installs as an app\n\n## Changed\n- Device access is no longer part of a group's Access settings. Members limited by it get all their devices back with this update\n- The installed Requests, Issues, Invites, and Security apps each have their own icon, drawn from Jellyfin's. An app that is already installed may keep its old icon until it is installed again\n\n## Fixed\n- Two changes to one user made at the same moment, such as a group save and a sign-up, could undo each other\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.40, which sends urgent browser notifications and keeps shared links out of an installed app's cache",
         "targetAbi": "12.4.0.0",
