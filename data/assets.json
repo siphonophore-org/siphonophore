@@ -551,5 +551,26 @@
     "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
     "version": "12.4.3.1",
     "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/necto/releases/download/v12.4.2026.21/necto-12.4.2026.21.zip": {
+    "updated": "2026-12-25T20:28:07Z",
+    "checksum": "a9399d53a06ffc45e2b0044d2dcb8757",
+    "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
+    "version": "12.4.2026.21",
+    "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/zooid/releases/download/v12.4.2026.15/zooid-12.4.2026.15.zip": {
+    "updated": "2026-12-25T20:24:52Z",
+    "checksum": "3e8c24a45ddea80544080c0aa632fe08",
+    "guid": "d25d4326-c40f-450a-95d1-377254a318ac",
+    "version": "12.4.2026.15",
+    "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/bract/releases/download/v12.4.2026.8/bract-12.4.2026.8.zip": {
+    "updated": "2026-12-25T20:24:04Z",
+    "checksum": "29778c32a1ff7e3a28872fea1f2b9262",
+    "guid": "b6b83f06-4eb5-406f-ad05-492abd7deb6e",
+    "version": "12.4.2026.8",
+    "targetAbi": "12.4.0.0"
   }
 }

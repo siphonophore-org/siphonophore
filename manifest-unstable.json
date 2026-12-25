@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.2026.21",
+        "changelog": "Unstable build from `92c0827` on the unstable branch.\n\n## Changes\n- Set the release to 12.4.3.1\n- keep daily recommendations and stop waiting on tmdb\n- document the new security page layout\n- simpler security page with blocked devices and confirmations\n- Set the release to 12.4.3.0\n- hold new devices until someone approves them\n- document new device approval\n- shoot the security pages\n- Set the release to 12.4.2.3\n- retake the screenshots\n- add the new rules to the code guide\n- read saved state through the store's tryload\n- judge ip ranges with stolon\n- run the background loops as stolon workers\n- read the library in pages for matching\n- open the databases through stolon\n- keep page stores in a database\n- follow script events only while scripts is on\n- save the notification log in batches\n- ask udisks once per check, turn on ban list\n- stop location downloads when the server stops\n- run commands and wireguard keys through stolon\n- use stolon's limiter for invites, pages and push\n- bound certificate runs and outside answers\n- never hold up handshakes while certificates load\n- keep live lists safe while they are sorted\n- bump stolon to 12.4.39\n- ship wgsidecar with each necto release\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.2026.21/necto-12.4.2026.21.zip",
+        "checksum": "a9399d53a06ffc45e2b0044d2dcb8757",
+        "timestamp": "2026-12-25T20:28:16Z"
+      },
+      {
         "version": "12.4.2026.20",
         "changelog": "Unstable build from `acd468d` on the unstable branch.\n\n## Changes\n- Set the release to 12.4.2.1\n- retake screenshots for stolon 12.4.38\n- bump stolon to 12.4.38\n- set the release to 12.4.2.0\n- retake screenshots and fold in skill notes\n- bump stolon to 12.4.37\n- show notifications in the invites user menu\n- move the request page onto the stolon shell\n- raise stolon to 12.4.35\n- drop the activity log notification channel\n",
         "targetAbi": "12.4.0.0",
@@ -180,6 +188,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.2026.15",
+        "changelog": "Unstable build from `b8fa2ee` on the unstable branch.\n\n## Changes\n- wait out the retry pause in the matrix\n- leave removed films alone and tidy failed copies\n- Set the release to 12.4.5.1\n- retake the screenshots\n- document the event queue and direct calls\n- check for culture mistakes at build\n- share the task base and batch the item lookups\n- count people in one query and share paging\n- tidy connection checks and the block list\n- run the background loops on the shared worker\n- stop library scans waiting on the sync database\n- treat a slow server as unreachable, not a stop\n- keep the pool index in memory while it plays\n- keep remembered things in capped maps\n- stopping a library read counts as a stop\n- drop a piece list when the file changed meanwhile\n- never use a proxy for other servers\n- stop reading a peer request at the size limit\n- check for blocking calls and clear the hits\n- bump stolon to 12.4.39\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/zooid/releases/download/v12.4.2026.15/zooid-12.4.2026.15.zip",
+        "checksum": "3e8c24a45ddea80544080c0aa632fe08",
+        "timestamp": "2026-12-25T20:24:54Z"
+      },
+      {
         "version": "12.4.2026.14",
         "changelog": "Unstable build from `842121c` on the unstable branch.\n\n## Changes\n- set the release to 12.4.5.0\n- tests and api doc for compatibility mode\n- retake screenshots, pin pool project name\n- pool test for tokenless link streams\n- add compatibility mode for tokenless link players\n- bump stolon to 12.4.38\n- set the release to 12.4.4.2\n- move to stolon 12.4.37 and retake shots\n",
         "targetAbi": "12.4.0.0",
@@ -302,6 +318,14 @@
     "owner": "siphonophore",
     "category": "MoviesAndShows",
     "versions": [
+      {
+        "version": "12.4.2026.8",
+        "changelog": "Unstable build from `f967542` on the unstable branch.\n\n## Changes\n- render the demo images\n- Set the release to 12.4.2.0\n- retake the screenshots\n- keep the blurred backdrop bright at its edges\n- draw posters, playlists and more subtitles\n- register services with the server, upload fonts as files\n- bump stolon to 12.4.39\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/bract/releases/download/v12.4.2026.8/bract-12.4.2026.8.zip",
+        "checksum": "29778c32a1ff7e3a28872fea1f2b9262",
+        "timestamp": "2026-12-25T20:24:06Z"
+      },
       {
         "version": "12.4.2026.7",
         "changelog": "Unstable build from `de1825e` on the unstable branch.\n\n## Changes\n- set the release to 12.4.1.3\n- retake screenshots on stolon 12.4.38\n- bump stolon to 12.4.38\n- set the release to 12.4.1.2\n- move to stolon 12.4.37, recheck cancel after wait\n",
