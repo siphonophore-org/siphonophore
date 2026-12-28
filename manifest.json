@@ -3,11 +3,19 @@
     "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
     "name": "Necto",
     "overview": "Tools to keep your Jellyfin server reachable, secure and healthy.",
-    "description": "Necto brings remote access, a reverse proxy, DDNS, a WireGuard VPN, groups and invites, new device approval, requests and issues, scripts, custom pages and storage monitoring into one plugin that runs entirely inside Jellyfin, with one place for permissions and one place for notifications.",
+    "description": "Necto brings remote access, a reverse proxy, DDNS, a WireGuard VPN, groups and invites, new device approval, requests and issues, scripts, custom pages, phone apps and storage monitoring into one plugin that runs entirely inside Jellyfin, with one place for permissions and one place for notifications.",
     "imageUrl": "https://raw.githubusercontent.com/siphonophore-org/siphonophore/main/brand/necto/catalog.svg",
     "owner": "siphonophore",
     "category": "Administration",
     "versions": [
+      {
+        "version": "12.4.4.0",
+        "changelog": "\n## Added\n- Apps, a new tool that builds phone apps for your server from screens and blocks, beside a live preview. Each app has its own address, name, icon, and style, and a phone can add it to its home screen. Turn it on with Enable apps in Settings > Apps\n- Apps play films, episodes, music, and audiobooks, with chapters, a sleep timer, and a place that follows the listener between devices. Stop in the player or the bar ends playback and keeps the place\n- Apps download films, episodes, music, and books to the phone and play them without the server, when the server is on HTTPS\n- Blocks for apps: Featured banner, Poster grid, Poster row, Continue watching, Search box, Browse tiles, Requests, Heading and text, Links, and Downloads\n- Components for apps, which are blocks made from headings, text, icons, artwork, buttons, and items, and can be used on every screen of an app\n- Pages in an app for each item, with its cast and similar items, for each person, and for each author, and full lists to sort, filter, and jump through by letter\n- Export and Import, which save an app as a file and add one from a file\n- Apps in Groups, which decides who may open each app. It gives no app until you choose one\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.41\n- The build needs Node.js 22, which bundles the client the apps call Jellyfin with from Jellyfin's TypeScript SDK",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.4.0/necto-12.4.4.0.zip",
+        "checksum": "4ea162bd8ffd7de7ed7827a8392d47ae",
+        "timestamp": "2026-12-28T04:18:36Z"
+      },
       {
         "version": "12.4.3.1",
         "changelog": "\n## Changed\n- Recommended for you is worked out once a day for each user by Refresh request discovery, so what they watch today counts from the next run\n- The request page shows its last seen rows at once in a new tab while it reads them again\n\n## Fixed\n- The request page waited on TMDb for Recommended for you before it showed any row, 15 seconds or more when TMDb did not answer. The other rows show without waiting for it",
