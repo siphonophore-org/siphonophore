@@ -99,6 +99,7 @@ A new project also needs its artwork in [brand](brand), an entry in [data/brand.
 | <img src="brand/necto/logo.svg" width="40"> | Necto | `#00A4DC` |
 | <img src="brand/zooid/logo.svg" width="40"> | Zooid | `#AA5CC3` |
 | <img src="brand/bract/logo.svg" width="40"> | Bract | `#E0763A` |
+| <img src="brand/pneuma/logo.svg" width="40"> | Pneuma | `#30A46C` |
 | <img src="brand/stolon/logo.svg" width="40"> | Stolon | `#6E7781` |
 
 | File | Use |
