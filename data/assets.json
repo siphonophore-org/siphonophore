@@ -607,5 +607,12 @@
     "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
     "version": "12.4.5.0",
     "targetAbi": "12.4.0.0"
+  },
+  "https://github.com/siphonophore-org/necto/releases/download/v12.4.5.1/necto-12.4.5.1.zip": {
+    "updated": "2026-12-28T23:16:49Z",
+    "checksum": "afad1ca171cde427538cfb074d7d6257",
+    "guid": "a8b5ecb0-fc00-428b-85e8-74b85820166d",
+    "version": "12.4.5.1",
+    "targetAbi": "12.4.0.0"
   }
 }
