@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.6.0",
+        "changelog": "\n## Added\n- Position on wide screens, in the Tab bar style of an app, puts the tabs in a slim sidebar, a full sidebar, a bar at the top or the bottom, or a menu that opens from a button beside the title. Apps keep the slim sidebar until you change it, and phones keep the bar at the bottom\n\n## Developer\n- An app's style has a WideTabs field, which is Rail, Sidebar, Top, Bottom, or Menu. A style without it reads as Rail",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.6.0/necto-12.4.6.0.zip",
+        "checksum": "60f970ccb2a4f4c13127d9a5d79b026a",
+        "timestamp": "2026-12-29T05:01:20Z"
+      },
+      {
         "version": "12.4.5.1",
         "changelog": "\n## Changed\n- The audiobook player shows the whole book as a bar with one piece for each chapter, with the chapter you are in and how many there are\n\n## Fixed\n- The next button of the player reached past the edge of a small phone with large text. It stays inside the screen",
         "targetAbi": "12.4.0.0",
