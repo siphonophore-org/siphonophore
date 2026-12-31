@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.6.4",
+        "changelog": "\n## Changed\n- An app icon with only a symbol and a color has round corners in a browser's tab. Save an app again to give it the new icon\n\n## Fixed\n- The favorite and watched buttons on an item's page in an app could disappear until the page was opened again. They stay\n- A downloaded book or film could open at an old place when the server was out of reach, and then save that place over the right one. A download keeps the latest place",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.6.4/necto-12.4.6.4.zip",
+        "checksum": "bd616dd8c2dda0e5ac8dd8886b8cdd3e",
+        "timestamp": "2026-12-31T18:08:56Z"
+      },
+      {
         "version": "12.4.6.3",
         "changelog": "\n## Changed\n- A PDF marked to read from right to left does so, and its links to the next or last page work\n- Wide tables, code, and long words in an EPUB fit the screen\n- Black drawings in an EPUB show in light colors on a dark background\n\n## Fixed\n- Pictures with a set size in an EPUB left large gaps or ran over the edge of the page. They keep their shape and fit\n- Pictures in an EPUB did not load when their names differed in case or the book did not list them. They load\n- A drawing used as a page in an EPUB stopped the reader. It opens like any other page\n- A chapter as tall as the screen grew without end in the Scroll layout. It keeps its height\n- Older EPUBs showed wrong letters or a white page. They are read in the encoding they were written in\n- Pages without a size in a picture book were cut off. They are measured first\n- A comic with folders could open on its second page. It opens on its first\n- A swipe that the phone interrupted left an EPUB between two pages. The nearest page moves into place\n- Swiping quickly at the end of a chapter could mix up two chapters. Each swipe waits its turn, and one past the end finishes the book\n- Turning the phone lost the place in a long comic page. The same part stays on screen",
         "targetAbi": "12.4.0.0",
