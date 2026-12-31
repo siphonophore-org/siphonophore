@@ -9,6 +9,22 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.6.3",
+        "changelog": "\n## Changed\n- A PDF marked to read from right to left does so, and its links to the next or last page work\n- Wide tables, code, and long words in an EPUB fit the screen\n- Black drawings in an EPUB show in light colors on a dark background\n\n## Fixed\n- Pictures with a set size in an EPUB left large gaps or ran over the edge of the page. They keep their shape and fit\n- Pictures in an EPUB did not load when their names differed in case or the book did not list them. They load\n- A drawing used as a page in an EPUB stopped the reader. It opens like any other page\n- A chapter as tall as the screen grew without end in the Scroll layout. It keeps its height\n- Older EPUBs showed wrong letters or a white page. They are read in the encoding they were written in\n- Pages without a size in a picture book were cut off. They are measured first\n- A comic with folders could open on its second page. It opens on its first\n- A swipe that the phone interrupted left an EPUB between two pages. The nearest page moves into place\n- Swiping quickly at the end of a chapter could mix up two chapters. Each swipe waits its turn, and one past the end finishes the book\n- Turning the phone lost the place in a long comic page. The same part stays on screen",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.6.3/necto-12.4.6.3.zip",
+        "checksum": "53d81e154393e173116bfadac3d5311c",
+        "timestamp": "2026-12-31T09:29:42Z"
+      },
+      {
+        "version": "12.4.6.2",
+        "changelog": "\n## Fixed\n- A description written in HTML or markdown showed its tags and marks in the apps. It shows as headings, paragraphs, lists and links",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.6.2/necto-12.4.6.2.zip",
+        "checksum": "8691eecd1cc93a598160aa773c942a6a",
+        "timestamp": "2026-12-31T08:23:24Z"
+      },
+      {
         "version": "12.4.6.1",
         "changelog": "\n## Added\n- Apps read books. PDF, EPUB and CBZ files open in the app, with swipes, full screen, enlarging, chapters, and saved options for the background, text size, font, spacing, page size and page turn\n- A book keeps its page in Jellyfin, so it goes on in another client. PDF and CBZ open on the same page there, and EPUB within about a page\n- Wide screens have an arrow on each side to turn the page, and a chapter that scrolls has buttons to the next and the previous one\n- Books can be downloaded, and they open without the server. The place is sent once the server is back\n- A Books template for new apps, and Continue reading for the Continue watching and Jump back in blocks\n- The app's icon covers the page for a moment while an app opens or comes back on a phone\n\n## Changed\n- The Featured banner goes round, so the first item follows the last\n\n## Fixed\n- A film could play on with sound and no picture after its app was reopened. The app opens on its home screen instead\n- A paused audiobook could start by itself after the connection dropped, and Play did nothing after going back to a stopped player. It stays paused, and Play starts it\n- The player could show an old cover or no title when it opened while paused or its list moved on. It shows what plays\n- A banner, list or search with audiobooks among other things listed a split audiobook file by file. It shows whole audiobooks\n\n## Developer\n- The Continue and NowPlaying blocks take the Reading feed\n- The build bundles pdf.js, foliate-js and zip.js from package-lock.json for the reader",
         "targetAbi": "12.4.0.0",
