@@ -9,6 +9,14 @@
     "category": "Administration",
     "versions": [
       {
+        "version": "12.4.2027.1",
+        "changelog": "Unstable build from `c22cd64` on the unstable branch.\n\n## Changes\n- retake the app screenshots\n- sort and filter lists by author, artist and album\n- rework the reader, players and app page scripts\n- add the icon and button fixes to the notes\n- keep the favorite and watched buttons on item pages\n- round the plain app icon in browser tabs\n- Set the release to 12.4.6.4\n- keep the latest place in downloaded books and films\n- Set the release to 12.4.6.3\n- make the book reader sturdier with odd books\n- Set the release to 12.4.6.2\n- read html and markdown in descriptions\n- Set the release to 12.4.6.1\n- add a book reader and splash to the apps\n- Set the release to 12.4.6.0\n- add tab positions and a menu for wide screens\n- drop the old pages bits from the screenshot kit\n- Set the release to 12.4.5.1\n- split the book progress bar by chapter\n- Set the release to 12.4.5.0\n- apps replace pages, plus services and better players\n- Set the release to 12.4.4.3\n- keep the bars in place and skip empty blocks\n- one shared poster and more icon buttons\n- fix the missing jump back in icon\n- Set the release to 12.4.4.2\n- drop the old apps address\n- Set the release to 12.4.4.1\n- more app blocks, offline fixes and cinematic layouts\n- Set the release to 12.4.4.0\n- add apps, a phone app builder with players\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/necto/releases/download/v12.4.2027.1/necto-12.4.2027.1.zip",
+        "checksum": "f7aab5d96ee550e681ed28cb5ddd5498",
+        "timestamp": "2027-01-01T21:39:46Z"
+      },
+      {
         "version": "12.4.2026.21",
         "changelog": "Unstable build from `92c0827` on the unstable branch.\n\n## Changes\n- Set the release to 12.4.3.1\n- keep daily recommendations and stop waiting on tmdb\n- document the new security page layout\n- simpler security page with blocked devices and confirmations\n- Set the release to 12.4.3.0\n- hold new devices until someone approves them\n- document new device approval\n- shoot the security pages\n- Set the release to 12.4.2.3\n- retake the screenshots\n- add the new rules to the code guide\n- read saved state through the store's tryload\n- judge ip ranges with stolon\n- run the background loops as stolon workers\n- read the library in pages for matching\n- open the databases through stolon\n- keep page stores in a database\n- follow script events only while scripts is on\n- save the notification log in batches\n- ask udisks once per check, turn on ban list\n- stop location downloads when the server stops\n- run commands and wireguard keys through stolon\n- use stolon's limiter for invites, pages and push\n- bound certificate runs and outside answers\n- never hold up handshakes while certificates load\n- keep live lists safe while they are sorted\n- bump stolon to 12.4.39\n- ship wgsidecar with each necto release\n",
         "targetAbi": "12.4.0.0",
@@ -187,6 +195,14 @@
     "owner": "siphonophore",
     "category": "Administration",
     "versions": [
+      {
+        "version": "12.4.2027.1",
+        "changelog": "Unstable build from `d7815e1` on the unstable branch.\n\n## Changes\n- fix the history pool checks\n- history only syncs when both sides are sync\n- drop upgrade steps older than 12.4.6.0\n- fix stale routes and versions in the docs\n- note 12.4.6.0 as the last upgrade stop\n- make history follow the connection direction\n- retake the phone dashboard and dated screenshots\n- pause pool test timers while the mac sleeps\n- fix pool scenarios for new routes and slow scans\n- sync watch history for matched users\n- group the api and drop the old routes\n- serve links at zooid videos and zooid audio\n",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/siphonophore-org/zooid/releases/download/v12.4.2027.1/zooid-12.4.2027.1.zip",
+        "checksum": "a7edd40e4ef7ac83d10745c390ff9d51",
+        "timestamp": "2027-01-01T21:34:58Z"
+      },
       {
         "version": "12.4.2026.15",
         "changelog": "Unstable build from `b8fa2ee` on the unstable branch.\n\n## Changes\n- wait out the retry pause in the matrix\n- leave removed films alone and tidy failed copies\n- Set the release to 12.4.5.1\n- retake the screenshots\n- document the event queue and direct calls\n- check for culture mistakes at build\n- share the task base and batch the item lookups\n- count people in one query and share paging\n- tidy connection checks and the block list\n- run the background loops on the shared worker\n- stop library scans waiting on the sync database\n- treat a slow server as unreachable, not a stop\n- keep the pool index in memory while it plays\n- keep remembered things in capped maps\n- stopping a library read counts as a stop\n- drop a piece list when the file changed meanwhile\n- never use a proxy for other servers\n- stop reading a peer request at the size limit\n- check for blocking calls and clear the hits\n- bump stolon to 12.4.39\n",
